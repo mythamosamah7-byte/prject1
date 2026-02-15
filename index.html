@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUI Display v14.0 - Final Core</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600&family=Fira+Code&family=VT323&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="prompt-message"></div>
+    <div id="code-container"><pre id="code-block"></pre></div>
+
+    <div id="final-sequence-container">
+        <div id="final-box"><h1 class="crt-text" data-text="eDEX-UI">eDEX-UI</h1></div>
+        <div id="loader-wrapper">
+            <div id="loading-text">LOADING...</div>
+            <div id="progress-container"><div id="progress-bar"></div></div>
+            <span id="progress-percent">0%</span>
+        </div>
+    </div>
+
+    <div id="fui-container">
+        <header class="fui-header">
+            <div id="fui-clock"></div>
+            <div class="sys-info"><span>FUI-OS v14.0 :: STATUS: SECURE & INTERACTIVE</span></div>
+        </header>
+        <div class="fui-left-panel">
+            <aside class="fui-sysmon">
+                <div class="mon-section"><h3>CPU CORE_1</h3><div class="bar-bg"><div class="bar-inner"></div></div></div>
+                <div class="mon-section"><h3>CPU CORE_2</h3><div class="bar-bg"><div class="bar-inner"></div></div></div>
+                <div class="mon-section"><h3>MEMORY</h3><div class="bar-bg"><div class="bar-inner"></div></div></div>
+                <div class="mon-section"><h3>GPU_TEMP</h3><div class="bar-bg"><div class="bar-inner"></div></div></div>
+            </aside>
+            <div class="fui-file-browser">
+                <div class="icon-grid" id="icon-grid-container">
+                    </div>
+            </div>
+        </div>
+        
+        <div class="fui-right-panel">
+            <main class="fui-main">
+                <p>> System boot complete. Awaiting command... </p>
+                <p>> User Directory Loaded. Ready for interaction.</p>
+                <p>> <span class="cursor"></span></p>
+            </main>
+            <div class="fui-keyboard">
+                <div class="keyboard-inner" id="keyboard-layout"></div>
+            </div>
+            <aside class="fui-side-visuals">
+                <div class="fui-creative-panel">
+                    <div class="sphere-scene">
+                        <div class="sphere" id="sphere-rings"></div>
+                        <div class="scan-ring"></div><div class="scan-ring"></div><div class="scan-ring"></div>
+                    </div>
+                </div>
+                <div class="fui-network-map-panel">
+                    <canvas id="networkCanvas"></canvas>
+                </div>
+            </aside>
+            <div class="fui-hacker-panel">
+                <pre id="hacker-effect-output"></pre>
+            </div>
+        </div>
+    </div>
+
+    <div id="popup-viewer" class="popup-overlay hidden">
+      <div class="popup-window">
+        <header class="popup-header">
+          <h3 id="popup-filename"></h3>
+          <button id="popup-close-button">&times;</button>
+        </header>
+        <main class="popup-content">
+          <div class="popup-code-panel popup-panel"><pre id="popup-code-content-wrapper"><code id="popup-code-content"></code></pre></div>
+          <div class="popup-web-panel popup-panel"><iframe id="popup-iframe" title="Web Preview"></iframe></div>
+        </main>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
